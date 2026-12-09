@@ -6,7 +6,7 @@
 [subrepo]
 	remote = ssh://aur@aur.archlinux.org/sobjectizer.git
 	branch = master
-	commit = 44cf15f1d1c1d77edce56fa48f435c8f6bff6257
-	parent = 9c03972b72cb5468b6ed3182dfc66a4630a8ce73
+	commit = e9f0b0ce17a01ad828f3fbf0765ef6e88da8b3c6
+	parent = a803458e5b4a75fda61ee86f37848611904be0a6
 	method = rebase
 	cmdver = 0.4.9
