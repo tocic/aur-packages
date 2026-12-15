@@ -6,7 +6,7 @@
 [subrepo]
 	remote = ssh://aur@aur.archlinux.org/nanobench.git
 	branch = master
-	commit = 5cc27687f0fb841241c472b3cc3cc0b92bc4cd5d
-	parent = 9c2e695f4d10e7d4b8359208f0aad08e5c1bf431
+	commit = aa69d8fc5c6384f807aa0418c5714a35d11e9ef4
+	parent = 1596230fb412d7edfcef7cef9fd7f10d31c8865a
 	method = rebase
 	cmdver = 0.4.9
