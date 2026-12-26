@@ -6,7 +6,7 @@
 [subrepo]
 	remote = ssh://aur@aur.archlinux.org/uni-algo.git
 	branch = master
-	commit = 5a870c392fbbfc020b6feaf8e8db1bdb34410b5e
-	parent = f0d51387dd8090932bee17f751ec45bbf8c0bd76
+	commit = aac80dfbab073f234f00a61da9a258d4af1820a1
+	parent = 30a2210cd12a11e50f1f3feabbd53a3196090ffd
 	method = rebase
 	cmdver = 0.4.9
