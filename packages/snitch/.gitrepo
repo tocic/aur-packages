@@ -6,7 +6,7 @@
 [subrepo]
 	remote = ssh://aur@aur.archlinux.org/snitch.git
 	branch = master
-	commit = 59a1971563e6c566970eec9006de52701e6e8486
-	parent = 32dc4e012999d30ae943fd23e52abdc401d1f3fe
+	commit = 733a125ef2436e5ad970e61e2319a54fe253e6a1
+	parent = 71a7a3ce270625c2206d928613769ccc61c04375
 	method = rebase
 	cmdver = 0.4.9
