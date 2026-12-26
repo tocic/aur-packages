@@ -7,6 +7,6 @@
 	remote = ssh://aur@aur.archlinux.org/doxide.git
 	branch = master
 	commit = 34b7cfa546bf21448c8eae0e4c1be80ed9f7646d
-	parent = 4ea21b9342af8c0e272004d200c1715c1d87004f
+	parent = ab234ed9ba4d577cf02333c94edbf6fa51f784e0
 	method = rebase
 	cmdver = 0.4.9
