@@ -6,7 +6,7 @@
 [subrepo]
 	remote = ssh://aur@aur.archlinux.org/cista.git
 	branch = master
-	commit = bf8357f24df9cf0bed2c225a256b9d8503826362
-	parent = 9f5615c8cac525bc689446693a291dd03b73da7d
+	commit = 811cc8d2d550e6d85932b7ddfca8953bfa25d544
+	parent = d81f26bb51d9f19f3574b9af7488e9b20b27ee68
 	method = rebase
 	cmdver = 0.4.9
